@@ -39,12 +39,12 @@
         "@eslint/js": "^10.0.1",
         "@stylistic/eslint-plugin": "^5.10.0",
         "eslint-plugin-jsdoc": "^62.9.0",
-        "eslint-plugin-perfectionist": "^5.12.1",
-        "globals": "^17.12.0"
+        "eslint-plugin-perfectionist": "^5.14.0",
+        "globals": "^17.15.0"
     },
     "devDependencies": {
-        "eslint": "^10.11.0",
-        "vitest": "^4.1.11"
+        "eslint": "^10.16.0",
+        "vitest": "^4.1.12"
     },
     "peerDependencies": {
         "eslint": "^10.0.0"
