@@ -6,12 +6,6 @@ import globals from 'globals';
 
 const rules = {
     ...js.configs.recommended.rules,
-    '@stylistic/array-bracket-newline': 'off',
-    '@stylistic/array-bracket-spacing': [
-        'error',
-        'never',
-    ],
-    '@stylistic/array-element-newline': 'off',
     '@stylistic/arrow-parens': [
         'error',
         'always',
@@ -41,6 +35,17 @@ const rules = {
     ],
     '@stylistic/key-spacing': 'error',
     '@stylistic/keyword-spacing': 'error',
+    '@stylistic/list-style': [
+        'error',
+        {
+            overrides: {
+                '()': 'off',
+                '<>': 'off',
+                '[]': { singleLine: { spacing: 'never' } },
+                '{}': { singleLine: { spacing: 'always' } },
+            },
+        },
+    ],
     '@stylistic/new-parens': 'error',
     '@stylistic/no-extra-semi': 'error',
     '@stylistic/no-mixed-spaces-and-tabs': 'error',
@@ -53,10 +58,6 @@ const rules = {
     ],
     '@stylistic/no-tabs': 'error',
     '@stylistic/no-trailing-spaces': 'error',
-    '@stylistic/object-curly-spacing': [
-        'error',
-        'always',
-    ],
     '@stylistic/operator-linebreak': [
         'error',
         'after',
@@ -127,11 +128,12 @@ const rules = {
     'jsdoc/require-jsdoc': [
         'error',
         {
+            contexts: [
+                ':matches(AssignmentExpression, ExportDefaultDeclaration, PropertyDefinition, VariableDeclarator) > :matches(ArrowFunctionExpression, FunctionExpression)',
+            ],
             publicOnly: true,
             require: {
-                ArrowFunctionExpression: true,
                 FunctionDeclaration: true,
-                FunctionExpression: true,
                 MethodDefinition: true,
             },
         },

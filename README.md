@@ -55,7 +55,7 @@ The base config enforces four-space indentation, single quotes, constructor pare
 
 ## Compatibility
 
-- Node: `^20.19.0 || ^22.13.0 || >=24`
+- Node: `^24.15.0 || >=26`
 - ESLint: `^10.0.0`
 
 ## Development
