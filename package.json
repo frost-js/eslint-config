@@ -1,6 +1,6 @@
 {
     "name": "@fr0st/eslint-config",
-    "version": "7.0.0",
+    "version": "7.0.1",
     "description": "ESLint shareable config for the Frost style.",
     "keywords": [
         "code",
