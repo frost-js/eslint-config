@@ -5,7 +5,7 @@
 [![npm downloads](https://img.shields.io/npm/dm/%40fr0st%2Feslint-config?style=flat-square)](https://www.npmjs.com/package/@fr0st/eslint-config)
 [![license](https://img.shields.io/github/license/frost-js/eslint-config?style=flat-square)](./LICENSE)
 
-ESLint shareable config for the *Frost* style.
+A shared ESLint configuration for JavaScript projects with separate browser and Node.js settings.
 
 ## Installation
 
@@ -60,14 +60,7 @@ The base config enforces four-space indentation, single quotes, constructor pare
 
 ## Development
 
-Install dependencies with `npm ci`.
-
-```bash
-npm test
-npm run lint
-```
-
-`npm test` runs the Vitest suite against the shared config.
+See [Contributing](./CONTRIBUTING.md) for setup, linting and test instructions.
 
 ## License
 
